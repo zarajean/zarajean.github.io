@@ -2,7 +2,7 @@
 
 Page personnelle : qui je suis et les projets d'analyse économique que j'ai réalisés en Python (Madagascar : inflation, chômage, PIB).
 
-🔗 **Site :** https://Zara.github.io
+🔗 **Site :** https://zarajean/Zara.github.io
 
 ## Contenu
 - `index.html` : la page de présentation
