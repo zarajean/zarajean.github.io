@@ -1,0 +1,53 @@
+body{
+    max-width: 800px;
+    margin:auto;
+    font-family:'Georgia', Times, serif;
+    height: auto;
+}   
+h1{
+    color: red;
+    font-size: 40px;
+    font-style:oblique;
+    background-color:darkgrey;
+    text-align: center;
+    text-transform: uppercase;
+    padding: 10px;
+    font-weight: 200px;
+    border: 10px;
+    border-radius: 30px;
+    border-style:solid;
+    border-color: blueviolet;
+}
+
+h2{
+    color: red;
+    font-style:italic;
+    text-align: center;
+}
+h3{
+    color: red;
+    text-align: center;
+    background-color:darkgrey;
+    background-size: 5px;
+    padding: 10px;
+    margin-top: 50px;
+    margin-bottom: 35px;
+    border: 10px;
+    border-radius: 30px;
+    border-style:solid;
+    border-color: blueviolet
+}
+ol{
+    margin-bottom: 50px;
+    }
+p{  
+    text-align:center;
+    }
+a{
+    text-decoration: none;
+    }
+
+img{
+    max-width: 50%;
+    
+    }
