@@ -1,0 +1,78 @@
+body{
+    max-width: 800px;
+    margin:auto;
+    font-family:'Georgia', Times, serif;
+    height: auto;
+}   
+h1{
+    color: red;
+    font-size: 40px;
+    font-style:oblique;
+    background-color:darkgrey;
+    text-align: center;
+    text-transform: uppercase;
+    padding: 10px;
+    font-weight: 200px;
+    border: 10px;
+    border-radius: 30px;
+    border-style:solid;
+    border-color: blueviolet;
+}
+
+h2{
+    color: red;
+    font-style:italic;
+    text-align: center;
+}
+h3{
+    color: red;
+    text-align: center;
+    background-color:darkgrey;
+    background-size: 5px;
+    padding: 10px;
+    margin-top: 50px;
+    margin-bottom: 35px;
+    border: 10px;
+    border-radius: 30px;
+    border-style:solid;
+    border-color: blueviolet
+}
+ol{
+    margin-bottom: 50px;
+    }
+p{  
+    text-align:center;
+    }
+a{
+    text-decoration: none;
+    }
+
+img{
+    max-width: 50%;
+    
+    }
+
+.carte{
+    border: 1px solid gray;
+    padding:1%;
+    border-radius: 30px;
+    border-color:skyblue;
+    border-width: 10px;
+    margin: 0px ;
+    border-style:double;
+    box-sizing: border-box; /** Evite que le padding et bordure fassent déborder la carte**/
+    transition: 0.2s;
+    flex-basis: 45%; 
+}
+
+.carte h4{
+    text-align: center;
+    text-decoration:underline ; 
+}
+
+.liste-cartes{
+    display: flex;flex-wrap:wrap;gap: 20px;
+}
+.carte:hover{
+    transform: scale(1.02);
+}
