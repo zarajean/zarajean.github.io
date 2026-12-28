@@ -71,8 +71,37 @@ img{
 }
 
 .liste-cartes{
+    text-align: center;
     display: flex;flex-wrap:wrap;gap: 20px;
 }
 .carte:hover{
     transform: scale(1.02);
+}
+
+.cadre{
+    padding: 15px;
+    border-radius: 10px;
+    border-color:blue;
+    border-style: groove;
+    border-width: 5px;
+    position:relative;
+}
+.cadre::before{
+    content: "💻";
+    position:absolute;
+    left: -12px;
+    font-size: 30px;
+}
+.cadre::after{
+    content: "💻";
+    position:absolute;
+    right:-5px;
+    bottom: -5px;
+    font-size: 30px;
+}
+
+@media(width<=600px) {
+    .carte{
+        flex: 100%;
+    }
 }
