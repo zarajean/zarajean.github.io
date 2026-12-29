@@ -5,15 +5,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Présentation ZARA</title>
-    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
     <div>
         <h1>à propos de moi</h1>
-        <h2>Qui suis-je?
-            <hr>
-        </h2>
+        <h2 id="question">Qui suis-je?</h2>
+        <p><button id="bouton">Cliquez ici</button></p>
+    </div>
+    <div id="presentation" class="cache">
         <p>Je suis <strong>RANDRIA</strong> <br>Mon prénom est <strong>Jean ZARA</strong><br>On m'appelle
             <strong>ZARA</strong>
         </p>
@@ -24,60 +25,75 @@
         <p>Je n'aime pas avoir <strong>trop</strong> d'amis.Je préfère rester chez moi. <br>Je suis
             <strong>casanier.</strong>
         </p>
-        <h3>La liste de quelques projets que j'ai réalisés:</h3>
     </div>
     <div class="cadre">
+        <h3>La liste de quelques projets que j'ai réalisés:</h3>
         <div class="liste-cartes">
             <div class="carte">
                 <h4>Inflation à Madagascar </h4>
                 <p>Évolution de l'inflation de Madagascar <strong>depuis 1990</strong>, avec pandas et matplotlib.</p>
-                <p><a
-                    href="https://github.com/zarajean/projets-economie-madagascar/tree/main/Projet%201%3A%20Inflation%20de%20Madagascar"
-                    target="_blank"><strong>Lien: </strong><em>inflation Madagascar</em></a></p>
+                <a href="https://github.com/zarajean/projets-economie-madagascar/tree/main/Projet%201%3A%20Inflation%20de%20Madagascar"
+                    target="_blank"><strong>Lien: </strong><em>inflation Madagascar</em></a>
             </div>
             <div class="carte">
                 <h4>Chômage à Madagascar </h4>
-                <p>« Évolution du taux de chômage de Madagascar (en points et en %, variation annuelle) <br>Le taux de hômage par décennie</p>
-                <p><a
-                    href="https://github.com/zarajean/projets-economie-madagascar/tree/main/Projet%202%20Ch%C3%B4mage"
-                    target="_blank"><strong>Lien: </strong><em>Chômage Madagascar</em></a></p>
+                <p>Évolution du taux de chômage de Madagascar (en points et en %, variation annuelle) <br>Chômage par
+                    décennie</p>
+                <a href="https://github.com/zarajean/projets-economie-madagascar/tree/main/Projet%202%20Ch%C3%B4mage"
+                    target="_blank"><strong>Lien: </strong><em>Chômage Madagascar</em></a>
             </div>
             <div class="carte">
-                <h4>PIB/habitant à Madagascar</h4>
-                <p>Le PIB/habitant de Madagascar a baissé de 15,2 % entre 1990 et 2025, alors que le Mozambique ou le Burkina Faso ont plus que doublé.</p>
-                <p><a
-                    href="https://github.com/zarajean/projets-economie-madagascar/tree/main/Projet%203%20PIB/"
-                    target="_blank"><strong>Lien: </strong><em>PIB par habitant Madagascar</em></a></p>
+                <h4>PIB/habitant à Madagascar </h4>
+                <p>Le PIB/habitant de Madagascar a baissé de 15,2 % entre 1990 et 2025, alors que le Mozambique ou le
+                    Burkina Faso ont plus que doublé.</p>
+                <a href="https://github.com/zarajean/projets-economie-madagascar/tree/main/Projet%203%20PIB/"
+                    target="_blank"><strong>Lien: </strong><em>PIB par habitant Madagascar</em></a>
             </div>
-                
             <div class="carte">
-                <h4>PIB/habitant et inflation</h4>
+                <h4>L'inflation et le PIB/habitant </h4>
                 <p>Corrélation faible (−0,21) entre l'inflation et la variation annuelle du PIB/habitant</p>
-                <p><a
-                    href="https://github.com/zarajean/projets-economie-madagascar/tree/main/Projet%204%20PIB%20et%20Inflation"
-                    target="_blank"><strong>Lien: </strong><em>PIB par habitant et inflation</em></a></p>
-            </div>    
+                <a href="https://github.com/zarajean/projets-economie-madagascar/tree/main/Projet%204%20PIB%20et%20Inflation"
+                    target="_blank"><strong>Lien: </strong><em>PIB par habitant et inflation</em></a>
+            </div>
             <div class="carte">
                 <h4>Classement des 50 pays africains selon le PIB/habitant (1990 et 2025) </h4>
                 <p>Madagascar est 43e sur 50 pays africains selon la variation du PIB/habitant (1990-2025)</p>
-                <p><a
-                    href="https://github.com/zarajean/projets-economie-madagascar/tree/main/Projet%205%20Classement%20pays_africains"
-                    target="_blank"><strong>Lien: </strong><em>classement des pays africains</em></a></p>
+                <a href="https://github.com/zarajean/projets-economie-madagascar/tree/main/Projet%205%20Classement%20pays_africains"
+                    target="_blank"><strong>Lien: </strong><em>classement des pays africains</em></a>
             </div>
             <div class="carte">
-                <h4>La droite de régression: Inflation et la variation annuelle du PIB/habitant de Madagascar</h4>
-                <p>Régression linéaire : l'inflation n'explique que 4,4 % (R² = 0,044) de la variation annuelle du PIB/habitant.</p>
-                <p><a
-                    href="https://github.com/zarajean/projets-economie-madagascar/tree/main/Projet%206%20regression%20lineaire"
-                        target="_blank"><strong>Lien: </strong><em>regression lineaire simple</em></a></p>
+                <h4>La droite de régression: Inflation et la variation annuelle du PIB/habitant de Madagascar </h4>
+                <p>Régression linéaire : l'inflation n'explique que 4,4 % (R² = 0,044) de la variation annuelle du
+                    PIB/habitant.</p>
+                <a href="https://github.com/zarajean/projets-economie-madagascar/tree/main/Projet%206%20regression%20lineaire"
+                    target="_blank"><strong>Lien:</strong><em>regression lineaire simple</em></a>
             </div>
         </div>
+
     </div>
+
     <div>
-        <p><img src="/images/courbe_1.png" alt="Le taux d'inflation de Madagascar"></p>
+        <p><img src="./images/courbe_1.png" alt="Le taux d'inflation de Madagascar"></p>
         <P style="color: gray;"><em>D'après International Monetary Fund via Banque mondiale, traité par Our World in
                 Data (licence CC BY 4.0).</em></P>
     </div>
+    <script>
+        const bouton = document.getElementById("bouton");
+        const reponse = document.getElementById("question");
+        const presentation = document.getElementById("presentation");
+        const annee = 2026;
+        const age = 22;
+        let prenom = "Jean";
+        console.log("Bonjour");
+        console.log("Bonjour," + prenom);
+        console.log(`Bonjour,${prenom}`);
+        console.log("J'ai " + age + " ans cette année" + annee);
+        bouton.addEventListener("click", function () {
+            if (reponse.textContent === "Qui suis-je?") { reponse.textContent = "Je m'appelle " + prenom }
+            else { reponse.textContent = "Qui suis-je?" };
+            presentation.classList.toggle("cache");
+        });
+    </script>
 </body>
 
 </html>
