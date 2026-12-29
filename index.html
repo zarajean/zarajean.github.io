@@ -11,7 +11,8 @@
 <body>
     <div>
         <h1>à propos de moi</h1>
-        <h2>Qui suis-je?</h2>
+        <button id="bouton">Cliquez ici</button>
+        <h2 id="question">Qui suis-je?</h2>
 
         <p>Je suis <strong>RANDRIA</strong> <br>Mon prénom est <strong>Jean ZARA</strong><br>On m'appelle
             <strong>ZARA</strong>
@@ -28,50 +29,44 @@
         <h3>La liste de quelques projets que j'ai réalisés:</h3>
         <div class="liste-cartes">
             <!-- comment mettre cette liste dans un cadre? -->
-            <div class="carte">    
+            <div class="carte">
                 <h4>Inflation à Madagascar </h4>
-                <p>description</p> 
-                <a
-                    href="https://github.com/zarajean/projets-economie-madagascar/tree/main/Projet%201%3A%20Inflation%20de%20Madagascar"
+                <p>description</p>
+                <a href="https://github.com/zarajean/projets-economie-madagascar/tree/main/Projet%201%3A%20Inflation%20de%20Madagascar"
                     target="_blank"><strong>Lien: </strong><em>inflation Madagascar</em></a>
             </div>
             <div class="carte">
                 <h4>Chômage à Madagascar </h4>
                 <p>description</p>
-                <a
-                    href="https://github.com/zarajean/projets-economie-madagascar/tree/main/Projet%202%20Ch%C3%B4mage"
+                <a href="https://github.com/zarajean/projets-economie-madagascar/tree/main/Projet%202%20Ch%C3%B4mage"
                     target="_blank"><strong>Lien: </strong><em>Chômage Madagascar</em></a>
             </div>
             <div class="carte">
                 <h4>PIB/habitant à Madagascar </h4>
                 <p>description</p>
-                <a
-                    href="https://github.com/zarajean/projets-economie-madagascar/tree/main/Projet%203%20PIB/"
+                <a href="https://github.com/zarajean/projets-economie-madagascar/tree/main/Projet%203%20PIB/"
                     target="_blank"><strong>Lien: </strong><em>PIB par habitant Madagascar</em></a>
             </div>
             <div class="carte">
                 <h4>PIB/habitant et inflation </h4>
                 <p>description</p>
-                <a
-                    href="https://github.com/zarajean/projets-economie-madagascar/tree/main/Projet%204%20PIB%20et%20Inflation"
+                <a href="https://github.com/zarajean/projets-economie-madagascar/tree/main/Projet%204%20PIB%20et%20Inflation"
                     target="_blank"><strong>Lien: </strong><em>PIB par habitant et inflation</em></a>
             </div>
             <div class="carte">
                 <h4>Classement des 50 pays africains selon le PIB/habitant (1990 et 2025) </h4>
                 <p>description</p>
-                <a
-                    href="https://github.com/zarajean/projets-economie-madagascar/tree/main/Projet%205%20Classement%20pays_africains"
+                <a href="https://github.com/zarajean/projets-economie-madagascar/tree/main/Projet%205%20Classement%20pays_africains"
                     target="_blank"><strong>Lien: </strong><em>classement des pays africains</em></a>
-            </div>    
-            <div class="carte">            
+            </div>
+            <div class="carte">
                 <h4>La droite de régression: Inflation et la variation annuelle du PIB/habitant de Madagascar </h4>
                 <p>description</p>
-                <a
-                    href="https://github.com/zarajean/projets-economie-madagascar/tree/main/Projet%206%20regression%20lineaire"
+                <a href="https://github.com/zarajean/projets-economie-madagascar/tree/main/Projet%206%20regression%20lineaire"
                     target="_blank"><strong>Lien:</strong><em>regression lineaire simple</em></a>
             </div>
         </div>
-    
+
     </div>
 
     <div>
@@ -81,12 +76,17 @@
     </div>
     <script>
         console.log("Bonjour");
-        let prenom ="Jean";
+        let prenom = "Jean";
         const année = 2026;
-        console.log("Bonjour,"+prenom);
+        console.log("Bonjour," + prenom);
         console.log(`Bonjour,${prenom}`);
-        const age=22;
-        console.log("J'ai "+age+"ans");
+        const age = 22;
+        console.log("J'ai " + age + " ans");
+        const bouton = document.getElementById("bouton")
+        const reponse = document.getElementById("question");
+        bouton.addEventListener("click", function () {
+            reponse.textContent = "Je m'appelle " + prenom;
+        });
     </script>
 </body>
 
