@@ -85,7 +85,11 @@
         const bouton = document.getElementById("bouton")
         const reponse = document.getElementById("question");
         bouton.addEventListener("click", function () {
-            reponse.textContent = "Je m'appelle " + prenom;
+        if (reponse.textContent === "Qui suis-je?") {
+        reponse.textContent="Je m'appelle" +prenom
+        } else {
+        reponse.textContent="Qui suis-je?"
+        }
         });
     </script>
 </body>
