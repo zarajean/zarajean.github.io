@@ -87,7 +87,8 @@
         const reponse = document.getElementById("question");
         const presentation = document.getElementById("présentation");
         bouton.addEventListener("click", function () {
-            reponse.textContent = "Je m'appelle " + prenom;
+            if (reponse.textContent === "Qui suis-je?") { reponse.textContent = "Je m'appelle " + prenom }
+            else { reponse.textContent = "Qui suis-je?" };
             presentation.classList.toggle("cache");
         });
     </script>
