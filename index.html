@@ -13,7 +13,8 @@
         <h1>à propos de moi</h1>
         <button id="bouton">Cliquez ici</button>
         <h2 id="question">Qui suis-je?</h2>
-
+    </div>
+    <div id="présentation" class="cache">
         <p>Je suis <strong>RANDRIA</strong> <br>Mon prénom est <strong>Jean ZARA</strong><br>On m'appelle
             <strong>ZARA</strong>
         </p>
@@ -82,14 +83,12 @@
         console.log(`Bonjour,${prenom}`);
         const age = 22;
         console.log("J'ai " + age + " ans");
-        const bouton = document.getElementById("bouton")
+        const bouton = document.getElementById("bouton");
         const reponse = document.getElementById("question");
+        const presentation = document.getElementById("présentation");
         bouton.addEventListener("click", function () {
-        if (reponse.textContent === "Qui suis-je?") {
-        reponse.textContent="Je m'appelle" +prenom
-        } else {
-        reponse.textContent="Qui suis-je?"
-        }
+            reponse.textContent = "Je m'appelle " + prenom;
+            presentation.classList.toggle("cache");
         });
     </script>
 </body>
