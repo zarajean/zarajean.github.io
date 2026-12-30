@@ -150,8 +150,7 @@ video {
     border: 5px solid blueviolet;
     border-radius: 20px;
 }
-.sombre video{
-    width: 30%;
-    border: 5px solid whitesmoke;
-    border-radius: 20px;
+
+.sombre video {
+    border-color: whitesmoke;
 }
