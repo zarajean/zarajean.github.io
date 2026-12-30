@@ -154,8 +154,14 @@ video {
 .sombre video {
     border-color: whitesmoke;
 }
-.sombre p a{
+
+.sombre p a {
     color: chartreuse;
-    text-decoration:underline;
+    text-decoration: underline;
     text-decoration-color: antiquewhite;
+}
+
+.carte a,
+.carte a:visited {
+    color: darkblue;
 }
