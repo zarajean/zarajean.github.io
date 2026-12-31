@@ -125,7 +125,7 @@ img {
     color: white;
 }
 
-#modesombre {
+body {
     transition: background-color 0.6s, color 0.6s;
 }
 
@@ -134,7 +134,8 @@ img {
 
 }
 
-.sombre .carte a {
+.sombre .carte a,
+.sombre .carte a:visited {
     color: chartreuse;
 }
 
@@ -164,4 +165,10 @@ video {
 .carte a,
 .carte a:visited {
     color: darkblue;
+}
+
+@media (max-width: 600px) {
+    video {
+        width: 70%;
+    }
 }
